@@ -39,3 +39,30 @@ traffic-analyzer-api/
 ├── Dockerfile
 ├── requirements.txt
 └── README.md
+
+## Como Executar o Projeto
+
+**Pré-requisito:** [Docker](https://www.docker.com/) instalado e em execução.
+
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/1moledu/traffic-analyzer-api.git](https://github.com/1moledu/traffic-analyzer-api.git)
+   cd traffic-analyzer-api
+   ```
+
+2. **Construa a imagem:**
+   ```bash
+   docker build -t traffic-analyzer-api .
+   ```
+
+3. **Inicie o container:**
+   ```bash
+   docker run --name traffic-api -p 8000:8000 traffic-analyzer-api
+   ```
+
+
+### Como Testar
+
+1. Acesse a documentação interativa (Swagger UI) em: `http://localhost:8000/docs`
+2. Abra a rota **`POST /analyze`**, clique em **Try it out** e envie um vídeo `.mp4` de trânsito.
+3. Copie o `job_id` retornado no JSON e acesse `http://localhost:8000/download/{job_id}` para baixar o vídeo processado.
