@@ -39,6 +39,9 @@ traffic-analyzer-api/
 ├── Dockerfile
 ├── requirements.txt
 └── README.md
+```
+
+---
 
 ## Como Executar o Projeto
 
@@ -57,9 +60,10 @@ traffic-analyzer-api/
 
 3. **Inicie o container:**
    ```bash
-   docker run --name traffic-api -p 8000:8000 traffic-analyzer-api
+   docker run --rm --name traffic-api -p 8000:8000 traffic-analyzer-api
    ```
 
+---
 
 ### Como Testar
 
